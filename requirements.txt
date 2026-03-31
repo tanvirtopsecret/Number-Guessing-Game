@@ -1,0 +1,2 @@
+# requirements.txt
+# No external packages needed, just Python 3.x
